@@ -1,0 +1,165 @@
+/* 🌈 Background gradient pastel aesthetic */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(135deg,
+        #ffdde1 0%,
+        #ee9ca7 25%,
+        #a1c4fd 60%,
+        #c2ffd8 100%);
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🌸 Container glassmorphism */
+.container {
+    width: 90%;
+    max-width: 430px;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2.3rem;
+    margin: 0;
+    color: #333;
+    font-weight: 600;
+}
+
+header p {
+    margin: 5px 0 15px;
+    color: #555;
+}
+
+/* Section title */
+.rencana-harian h2,
+.progress h2,
+.tip-singkat h2 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Teks kecil */
+.rencana-harian p,
+.tip-singkat p {
+    color: #444;
+}
+
+/* 🌸 Card tugas (glass soft) */
+.tugas-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 14px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.tugas-item label {
+    flex: 1;
+    color: #333;
+    font-weight: 500;
+}
+
+.hapus-btn {
+    color: #ff6b81;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.tugas-item input {
+    margin-right: 10px;
+}
+
+/* 🌸 Floating Add Button */
+.btn-floating {
+    position: fixed;
+    bottom: 30px;
+    right: calc(50% - 160px);
+    background: #ff9eb5;
+    color: white;
+    border: none;
+    font-size: 2rem;
+    padding: 12px 22px;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(255, 120, 150, 0.4);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-floating:hover {
+    transform: scale(1.08);
+}
+
+/* Buttons bawah */
+.hapus-semua button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    flex: 1;
+    margin: 5px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#hapus-selesai {
+    background: #a1c4fd;
+}
+
+#hapus-semua-btn {
+    background: #ff9eb5;
+}
+
+#hapus-selesai:hover,
+#hapus-semua-btn:hover {
+    filter: brightness(1.1);
+}
+
+/* Progress bar */
+.progress-bar {
+    background: rgba(255,255,255,0.6);
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #ff9eb5, #a1c4fd, #c2ffd8);
+    transition: width 0.4s ease;
+}
+
+.tersimpan {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    color: #444;
+}
+
+/* Tip singkat */
+.tip-singkat {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(255,255,255,0.55);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

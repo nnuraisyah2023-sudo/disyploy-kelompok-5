@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyDay - Pastel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>MyDay</h1>
+            <p>Mengatur hari, sedikit demi sedikit 💕</p>
+        </header>
+
+        <section class="rencana-harian">
+            <h2>Rencana Harian</h2>
+            <p>Tulis rencana kecil, selesaikan satu per satu ✨</p>
+        </section>
+
+        <div class="tugas-list"></div>
+
+        <button id="tambah-tugas" class="btn-floating">+</button>
+
+        <div class="hapus-semua">
+            <button id="hapus-selesai">Hapus Selesai</button>
+            <button id="hapus-semua-btn">Hapus Semua</button>
+        </div>
+
+        <p class="tersimpan">Tersimpan terakhir: -</p>
+
+        <section class="progress">
+            <h2>Progress hari ini</h2>
+            <p id="progress-text">0 selesai</p>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </section>
+
+        <section class="tip-singkat">
+            <h2>Tip singkat</h2>
+            <p>Pecah tugas besar menjadi beberapa tugas 10–20 menit. Mulai dari yang paling mudah ✨</p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
